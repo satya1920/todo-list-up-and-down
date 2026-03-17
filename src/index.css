@@ -1,0 +1,128 @@
+/* Page center */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main card */
+.todoList {
+    background: #ffffff;
+    width: 420px;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Title */
+.todoList h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+/* Input row */
+.todoList>div {
+    display: flex;
+    gap: 10px;
+}
+
+/* Input */
+.todoList input {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+.todoList input:focus {
+    border-color: #6366f1;
+}
+
+/* Add button */
+.addbtn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #6366f1;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.addbtn:hover {
+    background: #4f46e5;
+    transform: translateY(-1px);
+}
+
+/* Task list */
+.todoList ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Task item */
+.todoList li {
+    background: #f9fafb;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Task text */
+.task {
+    flex: 1;
+    font-size: 14px;
+    color: #374151;
+    word-break: break-word;
+}
+
+/* Buttons common */
+.todoList li button {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.todoList li button:hover {
+    transform: translateY(-1px);
+    opacity: 0.9;
+}
+
+/* Delete button */
+.deletbtn {
+    background: #ef4444;
+    color: white;
+}
+
+/* Move buttons */
+.movebtn {
+    background: #e5e7eb;
+    color: #374151;
+}
